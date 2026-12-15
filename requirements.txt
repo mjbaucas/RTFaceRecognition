@@ -16,7 +16,7 @@ Keras-Applications==1.0.8
 Keras-Preprocessing==1.1.0
 Markdown==3.2.1
 numpy==1.17.4
-oauthlib==3.1.0
+oauthlib==4.0.1
 opencv-python==3.4.7.28
 opt-einsum==3.2.0
 picamera==1.13
